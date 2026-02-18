@@ -6,14 +6,17 @@ Pomodoro Grove 3D is a cozy pomodoro game where a 3D garden grows only when you 
 
 ## Screenshots
 
+**Gameplay:**
+
+![Gameplay](images/plant%20gameplay.png)
+
 **Menu:**
+
 ![Menu screen](images/settings.png)
 
 **Plant Collection:**
-![Plant Collection](images/plant%20collection.png)
 
-**Gameplay:**
-![Gameplay](images/plant%20gameplay.png)
+![Plant Collection](images/plant%20collection.png)
 
 **Key Principles:**
 - No punishments
