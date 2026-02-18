@@ -4,6 +4,17 @@
 
 Pomodoro Grove 3D is a cozy pomodoro game where a 3D garden grows only when you focus. Each minute gives Focus you can spend to unlock plants, creatures, and zones.
 
+## Screenshots
+
+**Menu:**
+![Menu screen](public/images/settings.png)
+
+**Plant Collection:**
+![Plant Collection](public/images/plant%20collection.png)
+
+**Gameplay:**
+![Gameplay](public/images/plant%20gameplay.png)
+
 **Key Principles:**
 - No punishments
 - No decay
@@ -82,17 +93,6 @@ npm run preview
 ```
 
 The app will be available at `http://localhost:5173`
-
-## Screenshots
-
-Menu:
-![Menu screen](public/images/menu.png)
-
-Gameplay:
-![Gameplay](public/images/gameplay.png)
-
-Store:
-![Store](public/images/store.png)
 
 ## Repository
 
